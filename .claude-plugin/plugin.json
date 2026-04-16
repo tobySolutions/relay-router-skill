@@ -1,0 +1,21 @@
+{
+  "name": "relay-router",
+  "version": "0.1.0",
+  "description": "LLM inference router with pay-per-call USDC billing via x402. OpenAI-compatible endpoint routes across Cerebras, DeepSeek, Akash, Chutes, HuggingFace, Together, Groq, OpenAI, Anthropic, Google. No account required. Every call contributes to buyback-and-burn on the model's on-chain Solana token.",
+  "author": { "name": "Relay Router", "url": "https://relay-router-app.vercel.app" },
+  "homepage": "https://relay-router-app.vercel.app",
+  "repository": "https://github.com/tobySolutions/relay-router-skill",
+  "license": "MIT",
+  "keywords": [
+    "llm",
+    "inference",
+    "openai-compatible",
+    "x402",
+    "solana",
+    "usdc",
+    "ai-agents",
+    "multi-provider",
+    "pay-per-call",
+    "buyback-and-burn"
+  ]
+}

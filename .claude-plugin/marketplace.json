@@ -1,0 +1,10 @@
+{
+  "name": "relay-router-skill",
+  "description": "Relay Router — x402-paid multi-provider LLM inference on Solana",
+  "plugins": [
+    {
+      "name": "relay-router",
+      "path": ".claude-plugin"
+    }
+  ]
+}
